@@ -1,14 +1,13 @@
 # Final project
 
-Emotion Detection — Final Project for **Developing AI Applications with Python and Flask**.
+Emotion detector app made for the IBM "Developing AI Applications with Python and Flask" course.
 
-This application uses the Watson NLP Emotion Predict API to analyze text input and return emotion scores (`anger`, `disgust`, `fear`, `joy`, `sadness`) along with the `dominant_emotion`, deployed as a Flask web application.
+It uses the Watson NLP library to find the emotions in a piece of text (anger, disgust, fear, joy and sadness) and shows which one is the dominant emotion. The app runs on Flask.
 
-## Project Structure
+To run it:
 
-- `EmotionDetection/__init__.py` — Package initializer importing `emotion_detection`.
-- `EmotionDetection/emotion_detection.py` — Core `emotion_detector` function calling the Watson NLP Emotion Predict endpoint with error handling for status code `400`.
-- `test_emotion_detection.py` — Unit tests for `emotion_detector`.
-- `server.py` — Flask web server exposing `/` and `/emotionDetector`.
-- `templates/index.html` — Web interface for entering text and viewing emotion analysis results.
-- `static/mywebscript.js` — Client-side script calling `/emotionDetector`.
+```
+python3 server.py
+```
+
+then open localhost:5000 in the browser.
